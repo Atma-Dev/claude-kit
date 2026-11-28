@@ -1,0 +1,13 @@
+{
+  "name": "Standar Atma Dev",
+  "description": "Wajib terpasang di semua akun Claude anggota tim",
+  "required": [
+    "kit-tim",
+    "frontend-design@claude-plugins-official",
+    "gopls-lsp@claude-plugins-official",
+    "rust-analyzer-lsp@claude-plugins-official"
+  ],
+  "recommended": [],
+  "marketplaces": { "claude-plugins-official": "anthropics/claude-plugins-official" },
+  "requires": []
+}

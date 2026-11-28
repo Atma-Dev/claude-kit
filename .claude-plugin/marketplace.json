@@ -1,0 +1,8 @@
+{
+  "name": "atma-dev-kit",
+  "description": "Standar Claude Code tim Atma Dev",
+  "owner": { "name": "Atma Dev" },
+  "plugins": [
+    { "name": "kit-tim", "description": "Skill, hook, dan MCP standar tim", "source": "./kit-tim", "category": "productivity" }
+  ]
+}
