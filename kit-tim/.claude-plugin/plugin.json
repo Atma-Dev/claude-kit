@@ -1,6 +1,8 @@
 {
   "name": "kit-tim",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Skill, hook, dan MCP standar tim Atma Dev",
-  "author": { "name": "Atma Dev" }
+  "author": {
+    "name": "Atma Dev"
+  }
 }
